@@ -25,5 +25,7 @@ atlas?tab=overview, zuletzt geprüft am 17.01.2025.
 https://climate.copernicus.eu/global-climate-highlights-2024, zuletzt geprüft am 04.02.2025.
 
 Author: Leon Faller
+
 Reviewer: Prof. Dr: Lucas Menzel
+
 deadline: March 12, 2025
